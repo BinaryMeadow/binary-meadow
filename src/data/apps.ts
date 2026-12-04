@@ -1009,12 +1009,13 @@ export const apps: App[] = [
     summary:
       'A free, self-hosted OPDS server for ebooks, comics and audiobooks, with true OPDS 2.0 and reading progress that follows you between devices. Runs in Docker on your NAS or home server.',
     description:
-      'OPDSy Server turns the folders of books, comics and audiobooks on your NAS or home server into a private online library. Point any OPDS reading app at it, or open the web library in a browser, and read from anywhere you can reach your server.\n\nIt speaks both OPDS 2.0 and OPDS 1.2 from one address, so new and older apps alike can browse, search and download. Apps that support OPDS Progression, such as OPDSy, save your place on the server, so you can pick up on another device exactly where you stopped.\n\nKeep your folders exactly as they are, let the server arrange each library by author and series, or mix the two. Add users with their own access to each library, fill in missing details from online catalogues, and gather books into shared collections.\n\nOPDSy Server is free and always will be. It is closed source for now, and our aim is to open source it soon.',
+      'OPDSy Server turns the folders of books, comics and audiobooks on your NAS or home server into a private online library. Point any OPDS reading app at it, or open the web library in a browser, and read from anywhere you can reach your server.\n\nIt speaks both OPDS 2.0 and OPDS 1.2 from one address, so new and older apps alike can browse, search and download. Apps that support OPDS Progression, such as OPDSy, save your place on the server, so you can pick up on another device exactly where you stopped.\n\nKeep your folders exactly as they are, let the server arrange each library by author and series, or mix the two. Add users with their own access to each library, fill in missing details from online catalogues, and gather books into shared collections.\n\nOPDSy Server is free and always will be, and it is open source under the Apache 2.0 licence.',
     category: 'Books & Reference',
     icon: '/apps/opdsy.png',
     platforms: ['docker'],
     accent: '#1f6f8b',
     crossPromo: 'opdsy',
+    repository: 'https://github.com/BinaryMeadow/opdsy-server',
     downloads: [
       {
         label: 'Get the Docker image',
@@ -1025,7 +1026,7 @@ export const apps: App[] = [
     pricing: {
       label: 'Free forever · No ads · No account',
       detail:
-        'OPDSy Server is free, and it will stay free. There is no paid tier, no subscription, no account to create and no ads. It is closed source for now, and our aim is to open source it soon.',
+        'OPDSy Server is free, and it will stay free. There is no paid tier, no subscription, no account to create and no ads. The source code is on GitHub under the Apache 2.0 licence.',
       free: true,
     },
     techStack: ['.NET 10', 'ASP.NET Core', 'SQLite', 'React', 'TypeScript', 'Docker'],
@@ -1072,7 +1073,7 @@ export const apps: App[] = [
       {
         title: 'Free, and it will stay free',
         description:
-          'No paid tier, no subscription, no account and no ads. Every feature is included. It is closed source for now, and our aim is to open source it soon.',
+          'No paid tier, no subscription, no account and no ads. Every feature is included, and the source code is open on GitHub under the Apache 2.0 licence.',
       },
       {
         title: 'Works with any OPDS app',
@@ -1226,7 +1227,7 @@ docker compose up -d`,
       {
         question: 'Is it open source?',
         answer:
-          'Not yet. OPDSy Server is closed source for now, and our aim is to open source it soon. The Docker image is free for anyone to use in the meantime.',
+          'Yes. OPDSy Server is open source under the Apache 2.0 licence, and the code is on GitHub at github.com/BinaryMeadow/opdsy-server. Issues, ideas and pull requests are welcome.',
       },
       {
         question: 'Which reading apps can I use?',

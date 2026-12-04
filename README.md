@@ -12,7 +12,7 @@ server runtime required.
 | App | Platform | Repository |
 | --- | --- | --- |
 | **OPDSy** | Android (mobile) | https://github.com/binarymeadow/opdsy |
-| **OPDSy Server** | Docker (server) | Closed source for now |
+| **OPDSy Server** | Docker (server) | https://github.com/binarymeadow/opdsy-server |
 | **Jannah Builder** | Android (mobile) | https://github.com/binarymeadow/jannah-builder |
 | **GridWatch** | macOS & Windows (desktop) | https://github.com/binarymeadow/gridwatch |
 
