@@ -1012,6 +1012,7 @@ export const apps: App[] = [
       'OPDSy Server turns the folders of books, comics and audiobooks on your NAS or home server into a private online library. Point any OPDS reading app at it, or open the web library in a browser, and read from anywhere you can reach your server.\n\nIt speaks both OPDS 2.0 and OPDS 1.2 from one address, so new and older apps alike can browse, search and download. Apps that support OPDS Progression, such as OPDSy, save your place on the server, so you can pick up on another device exactly where you stopped.\n\nKeep your folders exactly as they are, let the server arrange each library by author and series, or mix the two. Add users with their own access to each library, fill in missing details from online catalogues, and gather books into shared collections.\n\nOPDSy Server is free and always will be, and it is open source under the Apache 2.0 licence.',
     category: 'Books & Reference',
     icon: '/apps/opdsy.png',
+    featureGraphic: '/apps/opdsy-server-feature.png',
     platforms: ['docker'],
     accent: '#1f6f8b',
     crossPromo: 'opdsy',

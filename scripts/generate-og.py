@@ -117,9 +117,8 @@ def make_app_feature(slug, feature_path):
 make_home()
 make_app_feature("jannah-builder", "public/apps/jannah-builder-feature.png")
 make_app_feature("opdsy", "public/apps/opdsy-feature.png")
+make_app_feature("opdsy-server", "public/apps/opdsy-server-feature.png")
 make_app_feature("spinely", "public/apps/spinely-feature.png")
 make_app_feature("task-monster", "public/apps/task-monster-feature.png")
 make_app("gridwatch", "GridWatch", "See every AI-assisted session.",
          "public/apps/gridwatch.png", "macOS & Windows")
-make_app("opdsy-server", "OPDSy Server", "Your books, comics and audiobooks, served your way.",
-         "public/apps/opdsy.png", "Docker")
