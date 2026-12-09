@@ -240,6 +240,11 @@
   font-weight: inherit;
 }
 
+.body .banner :global(.btn-primary),
+.body .banner :global(.btn-primary):hover {
+  color: #fff;
+}
+
 .bannerApp {
   display: flex;
   align-items: center;

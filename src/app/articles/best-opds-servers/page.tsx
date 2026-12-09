@@ -3,7 +3,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import DownloadButtons from '@/components/DownloadButtons';
 import { getApp } from '@/data/apps';
-import { opdsServersArticle as article } from '@/data/articles';
+import {
+  opdsServersArticle as article,
+  opdsyServerArticle,
+} from '@/data/articles';
 import { company } from '@/lib/site';
 import { JsonLd, articleSchema, breadcrumbSchema } from '@/lib/jsonld';
 import { sources, type SourceId } from './sources';
@@ -121,6 +124,19 @@ export default function BestOpdsServersPage() {
 
       <header className={styles.hero}>
         <h1>{article.title}</h1>
+        <p className={styles.lead}>
+          <strong>
+            Update, 9 December 2026: I have since built and open sourced my
+            own server, <Link href="/apps/opdsy-server/">OPDSy Server</Link>.
+            It is free, runs in a single Docker container, and was built to
+            fill the gaps this comparison kept running into.{' '}
+            <Link href={`/articles/${opdsyServerArticle.slug}/`}>
+              Here is why I built it
+            </Link>
+            . The comparison below covers the original seven servers and is
+            unchanged.
+          </strong>
+        </p>
         <p className={styles.lead}>
           Whilst integrating OPDS servers into{' '}
           <Link href="/apps/opdsy/">OPDSy</Link>, I got to know the servers

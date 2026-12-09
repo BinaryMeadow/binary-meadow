@@ -60,7 +60,7 @@ export default function ArticlesPage() {
             </h2>
             <p>{article.description}</p>
             <Link href={`/articles/${article.slug}/`} className={styles.readLink}>
-              Read the comparison
+              {article.readLabel}
             </Link>
           </article>
         ))}
