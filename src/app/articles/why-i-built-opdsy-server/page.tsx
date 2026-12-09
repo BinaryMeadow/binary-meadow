@@ -18,6 +18,9 @@ const repo = server.repository!;
 const quickStart = `${repo}/blob/main/docs/quick-start.md`;
 const playStore = opdsy.downloads.find((d) => d.platform === 'android')!.href;
 const appStore = opdsy.downloads.find((d) => d.platform === 'ios')!.href;
+const webLibrary = server.screenshots.find((s) =>
+  s.src.endsWith('/01-web-library.jpg'),
+)!;
 
 export const metadata: Metadata = {
   title: article.title,
@@ -154,6 +157,19 @@ export default function WhyIBuiltOpdsyServerPage() {
 
         <section id="what-it-does">
           <h2>What it does</h2>
+          <figure className={styles.figure}>
+            <Image
+              src={webLibrary.src}
+              alt={webLibrary.alt}
+              width={1280}
+              height={800}
+              sizes="(max-width: 900px) 100vw, 852px"
+            />
+            <figcaption>
+              The web library home page. Calm was the brief, and I like to
+              think it shows.
+            </figcaption>
+          </figure>
           <ul>
             <li>
               OPDS 2.0 and OPDS 1.2 from the same server, checked by an

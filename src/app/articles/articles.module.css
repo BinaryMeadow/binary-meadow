@@ -210,6 +210,25 @@
   font-size: 0.95rem;
 }
 
+.figure {
+  margin: 0 0 1.5rem;
+}
+
+.figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.figure figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--body);
+}
+
 .tree {
   margin: 1.25rem 0;
   padding: 1rem 1.25rem;
