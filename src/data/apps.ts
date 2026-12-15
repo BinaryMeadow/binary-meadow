@@ -426,7 +426,7 @@ export const apps: App[] = [
     ],
     comparison: {
       lead:
-        'Android has plenty of good readers. Most of them, though, are built either for the files on your device or for a server — so a self-hoster ends up running two apps. Every cell below is taken from the app’s own website, store listing, documentation or source code; where we could not confirm something from one of those, it is marked unconfirmed rather than guessed.',
+        'Android has plenty of good readers. Most of them, though, are built either for the files on your device or for a server — so a self-hoster ends up running two apps. The comparison uses each app’s own website, store listing, documentation or source code. Where support could not be confirmed, it is marked unconfirmed, or unavailable for vehicle integration.',
       columns: [
         {
           name: 'OPDSy',
@@ -515,6 +515,17 @@ export const apps: App[] = [
             { value: 'partial', note: 'Plays audio files in a built-in media player' },
             { value: 'no', note: 'Comics and manga only' },
             { value: 'unknown', note: 'Not in the feature list' },
+          ],
+        },
+        {
+          feature: 'Apple CarPlay and Android Auto',
+          cells: [
+            { value: 'no', note: 'Support not confirmed' },
+            { value: 'no', note: 'Support not confirmed' },
+            { value: 'no', note: 'Support not confirmed' },
+            { value: 'no', note: 'Support not confirmed' },
+            { value: 'no', note: 'Support not confirmed' },
+            { value: 'no', note: 'Support not confirmed' },
           ],
         },
         {
