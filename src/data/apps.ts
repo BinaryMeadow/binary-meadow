@@ -426,7 +426,7 @@ export const apps: App[] = [
     ],
     comparison: {
       lead:
-        'Android has plenty of good readers. Most of them, though, are built either for the files on your device or for a server — so a self-hoster ends up running two apps. The comparison uses each app’s own website, store listing, documentation or source code. Where support could not be confirmed, it is marked unconfirmed, or unavailable for vehicle integration.',
+        'Android has plenty of good readers. Most of them, though, are built either for the files on your device or for a server — so a self-hoster ends up running two apps. The comparison uses each app’s own website, store listing, documentation or source code. Where support could not be confirmed, it is marked unconfirmed.',
       columns: [
         {
           name: 'OPDSy',
@@ -520,12 +520,12 @@ export const apps: App[] = [
         {
           feature: 'Apple CarPlay and Android Auto',
           cells: [
-            { value: 'no', note: 'Support not confirmed' },
-            { value: 'no', note: 'Support not confirmed' },
-            { value: 'no', note: 'Support not confirmed' },
-            { value: 'no', note: 'Support not confirmed' },
-            { value: 'no', note: 'Support not confirmed' },
-            { value: 'no', note: 'Support not confirmed' },
+            { value: 'yes' },
+            { value: 'no', note: 'Not in the Play listing' },
+            { value: 'no', note: 'No Auto declaration in the source' },
+            { value: 'partial', note: 'Android Auto in F-Droid build only' },
+            { value: 'no', note: 'No Auto declaration in the source' },
+            { value: 'no', note: 'Not in the store listings' },
           ],
         },
         {
